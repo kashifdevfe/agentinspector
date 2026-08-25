@@ -1,0 +1,1 @@
+{"messages":[{"role":"user","content":"hello"},{"role":"assistant","content":"hi","tool_calls":[{"id":"call_1","function":{"name":"search","arguments":"{\"q\":\"ai\"}"}}]},{"role":"tool","tool_call_id":"call_1","name":"search","content":"ok"}]}
